@@ -294,3 +294,4 @@ date,location,district,dico,tmean_estimated_c,tmin_c,tmax_c,tmin_concelho_min_c,
 2026-11-29,Matosinhos,Porto,1308,12.4,9.65,15.15,,,,,"IPMA station fallback: daily mean of Pedras Rubras and S. Gens station extrema (station_count=2; station_names=Porto, Pedras Rubras; S. Gens)",2026-11-30T22:46:34Z
 2026-11-30,Matosinhos,Porto,1308,11,7.1,14.9,,,,,"IPMA station fallback: daily mean of Pedras Rubras and S. Gens station extrema (station_count=2; station_names=Porto, Pedras Rubras; S. Gens)",2026-12-01T05:58:34Z
 2026-12-01,Matosinhos,Porto,1308,11.75,8.05,15.45,,,,,"IPMA station fallback: daily mean of Pedras Rubras and S. Gens station extrema (station_count=2; station_names=Porto, Pedras Rubras; S. Gens)",2026-12-02T07:06:14Z
+2026-12-02,Matosinhos,Porto,1308,12,8.6,15.4,,,,,"IPMA station fallback: daily mean of Pedras Rubras and S. Gens station extrema (station_count=2; station_names=Porto, Pedras Rubras; S. Gens)",2026-12-03T11:50:27Z
