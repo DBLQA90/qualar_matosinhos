@@ -1951,3 +1951,8 @@
 "2026-12-11T07:44:45Z","historical-forecast","ok","2026-12-11T07:44:47Z","2026-12-11T07:44:48Z","Open-Meteo arquivo de previsões atualizado: 31 linha(s). "
 "2026-12-11T07:44:45Z","previous-runs","ok","2026-12-11T07:44:48Z","2026-12-11T07:44:49Z","Open-Meteo previous runs atualizados: 248 linha(s). "
 "2026-12-11T07:44:45Z","errors","ok","2026-12-11T07:44:49Z","2026-12-11T07:44:49Z","Open-Meteo erros calculados: 8462 linha(s). "
+"2026-12-12T02:40:43Z","history","erro","2026-12-12T02:40:43Z","2026-12-12T02:40:44Z","there is no package called ‘curl’"
+"2026-12-12T02:40:43Z","forecast","erro","2026-12-12T02:40:44Z","2026-12-12T02:40:44Z","there is no package called ‘curl’"
+"2026-12-12T02:40:43Z","historical-forecast","erro","2026-12-12T02:40:44Z","2026-12-12T02:40:44Z","there is no package called ‘curl’"
+"2026-12-12T02:40:43Z","previous-runs","erro","2026-12-12T02:40:44Z","2026-12-12T02:40:44Z","there is no package called ‘curl’"
+"2026-12-12T02:40:43Z","errors","ok","2026-12-12T02:40:44Z","2026-12-12T02:40:44Z","Open-Meteo erros calculados: 8462 linha(s). "
