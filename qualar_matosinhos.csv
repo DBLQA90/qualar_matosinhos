@@ -217,4 +217,5 @@ location,latitude,longitude,forecast_date,qualar_index,source,responsible_pollut
 "Matosinhos, Porto, Portugal",41.1821,-8.6891,2026-12-11,4,UA,PM2.5=34,89,63,48,34,Verde (0),Verde (0),Amarelo (1),Laranja (2),2,Laranja (2),PM10 48 µg/m³ - Amarelo (1); PM2.5 34 µg/m³ - Laranja (2),2026-12-11T07:44:54Z
 "Matosinhos, Porto, Portugal",41.1821,-8.6891,2026-12-12,4,UA,PM2.5=26,89,64,36,26,Verde (0),Verde (0),Amarelo (1),Laranja (2),2,Laranja (2),PM10 36 µg/m³ - Amarelo (1); PM2.5 26 µg/m³ - Laranja (2),2026-12-11T07:44:54Z
 "Matosinhos, Porto, Portugal",41.1821,-8.6891,2026-12-13,4,UA,PM2.5=27,86,54,37,27,Verde (0),Verde (0),Amarelo (1),Laranja (2),2,Laranja (2),PM10 37 µg/m³ - Amarelo (1); PM2.5 27 µg/m³ - Laranja (2),2026-12-13T01:23:35Z
-"Matosinhos, Porto, Portugal",41.1821,-8.6891,2026-12-14,3,UA,PM2.5=21,85,68,29,21,Verde (0),Verde (0),Verde (0),Amarelo (1),1,Amarelo (1),PM2.5 21 µg/m³ - Amarelo (1),2026-12-13T01:23:35Z
+"Matosinhos, Porto, Portugal",41.1821,-8.6891,2026-12-14,4,UA,PM2.5=28,95,69,37,28,Verde (0),Verde (0),Amarelo (1),Laranja (2),2,Laranja (2),PM10 37 µg/m³ - Amarelo (1); PM2.5 28 µg/m³ - Laranja (2),2026-12-14T01:13:54Z
+"Matosinhos, Porto, Portugal",41.1821,-8.6891,2026-12-15,3,UA,PM2.5=21;NO2=101,101,80,29,21,Verde (0),Verde (0),Verde (0),Amarelo (1),1,Amarelo (1),PM2.5 21 µg/m³ - Amarelo (1),2026-12-14T01:13:54Z
