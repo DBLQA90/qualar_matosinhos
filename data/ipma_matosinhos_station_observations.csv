@@ -9647,3 +9647,7 @@ datetime_utc,datetime_local,date_local,station_id,station_name,temperature_c,sou
 2026-12-17T13:00:00Z,2026-12-17T13:00:00+0000,2026-12-17,1200545,"Porto, Pedras Rubras",11.9,IPMA station hourly observations,2026-12-17T15:56:21Z
 2026-12-17T14:00:00Z,2026-12-17T14:00:00+0000,2026-12-17,1200545,"Porto, Pedras Rubras",11.8,IPMA station hourly observations,2026-12-17T15:56:21Z
 2026-12-17T15:00:00Z,2026-12-17T15:00:00+0000,2026-12-17,1200545,"Porto, Pedras Rubras",12,IPMA station hourly observations,2026-12-17T15:56:21Z
+2026-12-17T16:00:00Z,2026-12-17T16:00:00+0000,2026-12-17,1200545,"Porto, Pedras Rubras",12.1,IPMA station hourly observations,2026-12-17T19:53:04Z
+2026-12-17T17:00:00Z,2026-12-17T17:00:00+0000,2026-12-17,1200545,"Porto, Pedras Rubras",12.6,IPMA station hourly observations,2026-12-17T19:53:04Z
+2026-12-17T18:00:00Z,2026-12-17T18:00:00+0000,2026-12-17,1200545,"Porto, Pedras Rubras",13.3,IPMA station hourly observations,2026-12-17T19:53:04Z
+2026-12-17T19:00:00Z,2026-12-17T19:00:00+0000,2026-12-17,1200545,"Porto, Pedras Rubras",12.5,IPMA station hourly observations,2026-12-17T19:53:04Z
