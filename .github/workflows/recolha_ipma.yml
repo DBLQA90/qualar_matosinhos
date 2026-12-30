@@ -1,0 +1,46 @@
+name: Recolha IPMA (estações, avisos, FRIESA)
+
+# Guarda num ramo à parte (dados-ipma) o que o IPMA apaga ao fim de 24 horas.
+# Não toca em main, para não colidir com o "Pipeline diário Matosinhos".
+on:
+  schedule:
+    - cron: '17 1,5,9,13,17,21 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: recolha-ipma
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  recolher:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: 'release'
+          use-public-rspm: true
+      - name: Instalar jsonlite
+        run: Rscript -e 'install.packages("jsonlite")'
+      - name: Abrir o ramo dos dados
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin dados-ipma; then
+            git fetch --depth 1 origin dados-ipma
+            git worktree add -B dados-ipma ramo FETCH_HEAD
+          else
+            git worktree add --orphan -b dados-ipma ramo
+          fi
+      - name: Recolher
+        run: Rscript recolher_ipma.R ramo/dados
+      - name: Guardar
+        working-directory: ramo
+        run: |
+          git add dados
+          git diff --staged --quiet || git commit -m "Recolha $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin dados-ipma
