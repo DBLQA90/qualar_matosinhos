@@ -2136,3 +2136,8 @@
 "2026-12-30T21:34:18Z","historical-forecast","ok","2026-12-30T21:34:19Z","2026-12-30T21:34:20Z","Open-Meteo arquivo de previsões atualizado: 31 linha(s). "
 "2026-12-30T21:34:18Z","previous-runs","ok","2026-12-30T21:34:20Z","2026-12-30T21:34:21Z","Open-Meteo previous runs atualizados: 248 linha(s). "
 "2026-12-30T21:34:18Z","errors","ok","2026-12-30T21:34:21Z","2026-12-30T21:34:22Z","Open-Meteo erros calculados: 8614 linha(s). "
+"2026-12-31T17:26:37Z","history","ok","2026-12-31T17:26:37Z","2026-12-31T17:26:38Z","Open-Meteo histórico atualizado: 32 linha(s). "
+"2026-12-31T17:26:37Z","forecast","ok","2026-12-31T17:26:38Z","2026-12-31T17:26:51Z","Error in curl::curl_fetch_memory(url, handle = handle): Timeout was reached [api.open-meteo.com]: Connection timed out after 10001 milliseconds Request failed [ERROR]. Retrying in 1.9 seconds... | Open-Meteo previsão futura atualizada: 16 linha(s). "
+"2026-12-31T17:26:37Z","historical-forecast","ok","2026-12-31T17:26:51Z","2026-12-31T17:26:52Z","Open-Meteo arquivo de previsões atualizado: 32 linha(s). "
+"2026-12-31T17:26:37Z","previous-runs","ok","2026-12-31T17:26:52Z","2026-12-31T17:26:53Z","Open-Meteo previous runs atualizados: 248 linha(s). "
+"2026-12-31T17:26:37Z","errors","ok","2026-12-31T17:26:53Z","2026-12-31T17:26:53Z","Open-Meteo erros calculados: 8622 linha(s). "
