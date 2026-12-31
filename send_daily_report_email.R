@@ -1,9 +1,5 @@
 LOCAL_TZ <- "Europe/Lisbon"
 DAILY_DIR <- "daily"
-DEFAULT_RECIPIENTS <- c(
-  "diogo.almeida@ulsm.min-saude.pt",
-  "marciaisabel.balazeiro@ulsm.min-saude.pt"
-)
 
 env_value <- function(name, fallback = "") {
   value <- Sys.getenv(name, unset = "")
@@ -111,7 +107,7 @@ summary_path <- if (file.exists(quick_report_path)) quick_report_path else repor
 
 repo_url <- env_value("GITHUB_REPOSITORY_URL", "https://github.com/DBLQA90/qualar_matosinhos")
 report_url <- paste0(repo_url, "/blob/main/", report_path)
-recipients <- split_recipients(env_value("MAIL_TO", paste(DEFAULT_RECIPIENTS, collapse = ",")))
+recipients <- split_recipients(env_value("MAIL_TO"))
 if (length(recipients) == 0) {
   stop("No email recipients configured.", call. = FALSE)
 }
@@ -139,5 +135,5 @@ if (env_value("DRY_RUN") == "1") {
   cat("\n")
 } else {
   send_with_curl(message_file, from, recipients)
-  message(sprintf("OK email - sent %s to %s.", report_path, paste(recipients, collapse = ", ")))
+  message(sprintf("OK email - sent %s to %d recipient(s).", report_path, length(recipients)))
 }

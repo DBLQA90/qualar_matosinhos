@@ -9,7 +9,7 @@ concurrency:
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
-  MAIL_TO: diogo.almeida@ulsm.min-saude.pt,marciaisabel.balazeiro@ulsm.min-saude.pt
+  MAIL_TO: ${{ secrets.MAIL_TO }}
 
 jobs:
   send-email:
