@@ -1,2 +1,2 @@
-ultima_recolha: 2026-12-31T22:40:52Z
+ultima_recolha: 2027-01-01T08:20:53Z
 falhas: nenhuma
